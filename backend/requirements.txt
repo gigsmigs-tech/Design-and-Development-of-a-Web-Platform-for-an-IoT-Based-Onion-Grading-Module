@@ -1,0 +1,17 @@
+flask
+flask-cors
+mysql-connector-python
+python-dotenv
+psycopg2-binary
+flask-sqlalchemy
+flask-marshmallow
+Flask-Migrate
+marshmallow-sqlalchemy
+pytest
+pytest-cov
+pytest-xdist
+flask-mail
+paho-mqtt
+requests
+joblib
+numpy
